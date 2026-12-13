@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1844-replace-all-digits-with-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Sliding Window
 |  |
