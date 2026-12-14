@@ -20,4 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+## Array
+|  |
+| ------- |
+| [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
+## Math
+|  |
+| ------- |
+| [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
 <!---LeetCode Topics End-->
