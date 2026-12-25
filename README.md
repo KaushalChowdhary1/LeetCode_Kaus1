@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -78,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2000-reverse-prefix-of-word) |
+## Simulation
+|  |
+| ------- |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 <!---LeetCode Topics End-->
