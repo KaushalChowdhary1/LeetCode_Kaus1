@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2000-reverse-prefix-of-word) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -88,4 +90,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
