@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Sorting
 |  |
