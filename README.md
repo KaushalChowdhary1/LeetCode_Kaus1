@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
+| [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
@@ -100,4 +102,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
+## Matrix
+|  |
+| ------- |
+| [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
+## Number Theory
+|  |
+| ------- |
+| [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 <!---LeetCode Topics End-->
