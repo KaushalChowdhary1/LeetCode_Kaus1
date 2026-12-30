@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3842-toggle-light-bulbs) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
@@ -28,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
@@ -37,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0260-single-number-iii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
