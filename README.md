@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
+| [2235-add-two-integers](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2235-add-two-integers) |
 | [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3370-smallest-number-with-all-set-bits) |
