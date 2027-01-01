@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0231-power-of-two) |
+| [0507-perfect-number](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0507-perfect-number) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
 | [2235-add-two-integers](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2235-add-two-integers) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
