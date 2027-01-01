@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [0260-single-number-iii](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0260-single-number-iii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0507-perfect-number) |
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 ## Prime Factorization
@@ -122,13 +125,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 ## Prime Number Sieve
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
