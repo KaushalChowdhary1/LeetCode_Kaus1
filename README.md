@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1796-second-largest-digit-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3842-toggle-light-bulbs) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1486-xor-operation-in-an-array) |
 | [2235-add-two-integers](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2235-add-two-integers) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3370-smallest-number-with-all-set-bits) |
@@ -119,28 +122,41 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2614-prime-in-diagonal](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2614-prime-in-diagonal) |
 ## Prime Factorization
 |  |
 | ------- |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Primality Test
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Sieve Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Prime Number Sieve
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Enumeration
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0204-count-primes) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 <!---LeetCode Topics End-->
