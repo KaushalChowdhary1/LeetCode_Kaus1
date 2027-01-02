@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1796-second-largest-digit-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1844-replace-all-digits-with-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KaushalChowdhary1/LeetCode_Kaus1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
